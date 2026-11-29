@@ -4397,5 +4397,10 @@
     "lat": 51.3761283,
     "lon": 13.7576971,
     "display_name": "Ortrand, Oberspreewald-Lausitz, Brandenburg, Deutschland"
+  },
+  "muhlberg elbe deutschland": {
+    "lat": 51.4344274,
+    "lon": 13.2172472,
+    "display_name": "Mühlberg/Elbe, Liebenwerda, Elbe-Elster, Brandenburg, Deutschland"
   }
 }
