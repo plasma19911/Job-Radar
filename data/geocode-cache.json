@@ -4402,5 +4402,15 @@
     "lat": 51.4344274,
     "lon": 13.2172472,
     "display_name": "Mühlberg/Elbe, Liebenwerda, Elbe-Elster, Brandenburg, Deutschland"
+  },
+  "14478 potsdam deutschland": {
+    "lat": 52.3659105,
+    "lon": 13.0929525,
+    "display_name": "14478, Waldstadt II, Potsdam, Brandenburg, Deutschland"
+  },
+  "expanded15:12169 berlin": {
+    "lat": 52.4547923,
+    "lon": 13.3435259,
+    "display_name": "12169, Steglitz, Steglitz-Zehlendorf, Berlin, Deutschland"
   }
 }
