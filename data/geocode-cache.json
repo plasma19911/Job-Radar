@@ -4412,5 +4412,11 @@
     "lat": 52.4547923,
     "lon": 13.3435259,
     "display_name": "12169, Steglitz, Steglitz-Zehlendorf, Berlin, Deutschland"
-  }
+  },
+  "waldkraiburger straße 5 12347 berlin deutschland": {
+    "lat": 52.4502014,
+    "lon": 13.4330549,
+    "display_name": "5, Waldkraiburger Straße, Britz, Neukölln, Berlin, 12347, Deutschland"
+  },
+  "extra:fehrbelliner platz 4 vollzeit publizierung bis 04 01 2027 unbefristet 10707 berlin": null
 }
