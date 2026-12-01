@@ -4418,5 +4418,17 @@
     "lon": 13.4330549,
     "display_name": "5, Waldkraiburger Straße, Britz, Neukölln, Berlin, 12347, Deutschland"
   },
-  "extra:fehrbelliner platz 4 vollzeit publizierung bis 04 01 2027 unbefristet 10707 berlin": null
+  "extra:fehrbelliner platz 4 vollzeit publizierung bis 04 01 2027 unbefristet 10707 berlin": null,
+  "langenstr 28195 bremen deutschland": {
+    "lat": 53.0768203,
+    "lon": 8.8037738,
+    "display_name": "Langenstraße, Ansgari-Viertel, Altstadt, Mitte, Bremen-Mitte, Bremen, 28195, Deutschland"
+  },
+  "extra:furstenbrunner weg 22 30 unbefristet 14059 berlin": null,
+  "major-portals:10115 bedburg": {
+    "lat": 50.9972161,
+    "lon": 6.5767648,
+    "display_name": "Bedburg, Rhein-Erft-Kreis, Nordrhein-Westfalen, 50181, Deutschland"
+  },
+  "nokey:k benhavn capital regiondenmark denmark": null
 }
