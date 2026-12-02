@@ -4436,5 +4436,22 @@
     "lat": 50.938361,
     "lon": 6.959974,
     "display_name": "Köln, Nordrhein-Westfalen, Deutschland"
-  }
+  },
+  "major-portals:14612 falkensee": {
+    "lat": 52.5738358,
+    "lon": 13.0817506,
+    "display_name": "14612, Falkensee, Havelland, Brandenburg, Deutschland"
+  },
+  "major-portals:klettbach berlin hamburg klettbach": null,
+  "major-portals:14612 falkensee 14612 falkensee": {
+    "lat": 52.5500713,
+    "lon": 13.1102302,
+    "display_name": "Gewerbegebiet Falkensee Süd, Seegefeld, Falkensee, Havelland, Brandenburg, 14612, Deutschland"
+  },
+  "major-portals:85622 brandenburg": {
+    "lat": 50.994119,
+    "lon": 10.1722441,
+    "display_name": "Brandenburg, K 505, Gerstungen, Lauchröden, Gerstungen, Wartburgkreis, Thüringen, 99819, Deutschland"
+  },
+  "nokey:brooklyn new york united states": null
 }
