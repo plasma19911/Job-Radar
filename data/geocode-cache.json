@@ -4431,5 +4431,10 @@
     "display_name": "Bedburg, Rhein-Erft-Kreis, Nordrhein-Westfalen, 50181, Deutschland"
   },
   "nokey:k benhavn capital regiondenmark denmark": null,
-  "strava berlin deutschland": null
+  "strava berlin deutschland": null,
+  "major-portals:85622 koln": {
+    "lat": 50.938361,
+    "lon": 6.959974,
+    "display_name": "Köln, Nordrhein-Westfalen, Deutschland"
+  }
 }
