@@ -4453,5 +4453,10 @@
     "lon": 10.1722441,
     "display_name": "Brandenburg, K 505, Gerstungen, Lauchröden, Gerstungen, Wartburgkreis, Thüringen, 99819, Deutschland"
   },
-  "nokey:brooklyn new york united states": null
+  "nokey:brooklyn new york united states": null,
+  "major-portals:10115 hamburg": {
+    "lat": 53.5501721,
+    "lon": 10.0013165,
+    "display_name": "Hamburg, Deutschland"
+  }
 }
