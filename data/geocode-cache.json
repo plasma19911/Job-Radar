@@ -4458,5 +4458,15 @@
     "lat": 53.5501721,
     "lon": 10.0013165,
     "display_name": "Hamburg, Deutschland"
+  },
+  "03253 schonborn deutschland": {
+    "lat": 50.3028145,
+    "lon": 7.99516,
+    "display_name": "Schönborn, Aar-Einrich, Rhein-Lahn-Kreis, Rheinland-Pfalz, Deutschland"
+  },
+  "12161 berlin deutschland": {
+    "lat": 52.4703845,
+    "lon": 13.3269733,
+    "display_name": "12161, Friedenau, Tempelhof-Schöneberg, Berlin, Deutschland"
   }
 }
