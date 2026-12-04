@@ -4468,5 +4468,37 @@
     "lat": 52.4703845,
     "lon": 13.3269733,
     "display_name": "12161, Friedenau, Tempelhof-Schöneberg, Berlin, Deutschland"
+  },
+  "12103 berlin deutschland": {
+    "lat": 52.4639958,
+    "lon": 13.3746306,
+    "display_name": "12103, Tempelhof, Tempelhof-Schöneberg, Berlin, Deutschland"
+  },
+  "extra:mullerstr 146 vollzeit befristet 13353 berlin": null,
+  "extra:alarichstr 12 17 unbefristet 12105 berlin": null,
+  "extra:mullerstr 146 soziale berufe sonstige teilzeit publizierung bis 28 12 2026 unbefristet 13353 berlin": null,
+  "extra:klosterstr 59 publizierung bis 17 12 2026 10179 berlin": null,
+  "extra:ba lichtenberg große leege str 103 vollzeit publizierung bis 25 12 2026 unbefristet 13055 berlin": null,
+  "extra:ba lichtenberg große leege str 103 vollzeit publizierung bis 01 01 2027 unbefristet 13055 berlin": null,
+  "major-portals:bundesweit home office bundesweit": null,
+  "major-portals:10115 augsburg": {
+    "lat": 48.3690341,
+    "lon": 10.8979522,
+    "display_name": "Augsburg, Bayern, Deutschland"
+  },
+  "expanded15:13597 berlin": {
+    "lat": 52.5272571,
+    "lon": 13.2194854,
+    "display_name": "13597, Wilhelmstadt, Spandau, Berlin, Deutschland"
+  },
+  "expanded15:14165 berlin": {
+    "lat": 52.4175504,
+    "lon": 13.2535113,
+    "display_name": "14165, Zehlendorf, Steglitz-Zehlendorf, Berlin, Deutschland"
+  },
+  "expanded15:deutschland": {
+    "lat": 51.1638175,
+    "lon": 10.4478313,
+    "display_name": "Deutschland"
   }
 }
