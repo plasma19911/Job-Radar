@@ -4505,5 +4505,27 @@
     "lat": 48.1794705,
     "lon": 11.2547202,
     "display_name": "Fürstenfeldbruck, Landkreis Fürstenfeldbruck, Bayern, 82256, Deutschland"
+  },
+  "bernau bei berlin germany deutschland": null,
+  "konigs wusterhausen germany deutschland": null,
+  "oranienburg germany deutschland": null,
+  "extra:berliner allee 210 vollzeit 13088 berlin": null,
+  "extra:sachsische str 28 berufserfahrung junior level buro verwaltung sachbearbeitung 10707 berlin": null,
+  "extra:konigstr 5 3 574 4 793 eur 14163 berlin": null,
+  "extra:klosterstr 59 publizierung bis 07 01 2027 10179 berlin": null,
+  "major-portals:10115 furstenfeldbruck": {
+    "lat": 48.1794705,
+    "lon": 11.2547202,
+    "display_name": "Fürstenfeldbruck, Landkreis Fürstenfeldbruck, Bayern, 82256, Deutschland"
+  },
+  "expanded15:10963 berlin": {
+    "lat": 52.5001884,
+    "lon": 13.381143,
+    "display_name": "10963, Kreuzberg, Friedrichshain-Kreuzberg, Berlin, Deutschland"
+  },
+  "expanded15:12163 berlin": {
+    "lat": 52.4626394,
+    "lon": 13.3184892,
+    "display_name": "12163, Steglitz, Steglitz-Zehlendorf, Berlin, Deutschland"
   }
 }
