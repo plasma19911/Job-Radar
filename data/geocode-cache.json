@@ -4542,5 +4542,10 @@
     "lat": 48.1421548,
     "lon": 11.7462564,
     "display_name": "85622, Feldkirchen, Landkreis München, Bayern, Deutschland"
+  },
+  "major-portals:85622 berlin": {
+    "lat": 52.5173885,
+    "lon": 13.3951309,
+    "display_name": "Berlin, Deutschland"
   }
 }
