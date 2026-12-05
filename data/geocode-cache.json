@@ -4527,5 +4527,15 @@
     "lat": 52.4626394,
     "lon": 13.3184892,
     "display_name": "12163, Steglitz, Steglitz-Zehlendorf, Berlin, Deutschland"
+  },
+  "15326 lebus deutschland": {
+    "lat": 52.4368527,
+    "lon": 14.4725265,
+    "display_name": "15326, Schönfließ, Lebus, Märkisch-Oderland, Brandenburg, Deutschland"
+  },
+  "major-portals:10115 feldkirchen": {
+    "lat": 48.8374348,
+    "lon": 12.5296877,
+    "display_name": "Feldkirchen, Landkreis Straubing-Bogen, Bayern, 94351, Deutschland"
   }
 }
