@@ -4547,5 +4547,12 @@
     "lat": 52.5173885,
     "lon": 13.3951309,
     "display_name": "Berlin, Deutschland"
+  },
+  "aachen berlin munich deutschland": null,
+  "nokey:united states remote": null,
+  "nokey:united states": {
+    "lat": 52.515292,
+    "lon": 13.3781671,
+    "address": "Botschaft der Vereinigten Staaten von Amerika, 2, Pariser Platz, Friedrich-Wilhelm-Stadt, Mitte, Berlin, 10117, Deutschland"
   }
 }
