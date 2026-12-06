@@ -4554,5 +4554,15 @@
     "lat": 52.515292,
     "lon": 13.3781671,
     "address": "Botschaft der Vereinigten Staaten von Amerika, 2, Pariser Platz, Friedrich-Wilhelm-Stadt, Mitte, Berlin, 10117, Deutschland"
+  },
+  "glienicker weg 125 127 12489 berlin deutschland": {
+    "lat": 52.4331473,
+    "lon": 13.5553331,
+    "display_name": "Glienicker Weg, Wohnanlage Zinsgutstraße, Adlershof-Süd, Adlershof, Treptow-Köpenick, Berlin, 12489, Deutschland"
+  },
+  "major-portals:14467 oder": {
+    "lat": 49.2883033,
+    "lon": 12.1552913,
+    "display_name": "Oder, Steinberg am See, Wackersdorf (VGem), Landkreis Schwandorf, Bayern, 92449, Deutschland"
   }
 }
