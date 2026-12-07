@@ -4569,5 +4569,11 @@
     "lat": 49.2883033,
     "lon": 12.1552913,
     "display_name": "Oder, Steinberg am See, Wackersdorf (VGem), Landkreis Schwandorf, Bayern, 92449, Deutschland"
+  },
+  "hq berlin bergmannstr 214 bergmannstr deutschland": null,
+  "berlin tiergarten deutschland": {
+    "lat": 52.5143746,
+    "lon": 13.3364504,
+    "display_name": "Tiergarten, Joseph-Haydn-Straße, Hansaviertel, Mitte, Berlin, 10557, Deutschland"
   }
 }
