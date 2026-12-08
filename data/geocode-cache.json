@@ -4581,5 +4581,10 @@
     "lon": 13.2879135,
     "display_name": "14059, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
   },
-  "berlin based deutschland": null
+  "berlin based deutschland": null,
+  "expanded15:04105 leipzig": {
+    "lat": 51.3506074,
+    "lon": 12.3601321,
+    "display_name": "04105, Zentrum-Nordwest, Mitte, Leipzig, Sachsen, Deutschland"
+  }
 }
