@@ -4586,5 +4586,21 @@
     "lat": 51.3506074,
     "lon": 12.3601321,
     "display_name": "04105, Zentrum-Nordwest, Mitte, Leipzig, Sachsen, Deutschland"
+  },
+  "sachsendamm 61 10829 berlin deutschland": {
+    "lat": 52.4750334,
+    "lon": 13.3614098,
+    "display_name": "61, Sachsendamm, Rote Insel, Schöneberg, Tempelhof-Schöneberg, Berlin, 10829, Deutschland"
+  },
+  "extra:klosterstr 59 senatsverwaltung fur finanzen publizierung bis 23 12 2026 10179 berlin": null,
+  "major-portals:13587 berlin": {
+    "lat": 52.5769005,
+    "lon": 13.1855967,
+    "display_name": "13587, Hakenfelde, Spandau, Berlin, Deutschland"
+  },
+  "expanded15:09638 lichtenberg erzgebirge": {
+    "lat": 50.8327072,
+    "lon": 13.4022855,
+    "display_name": "09638, Lichtenberg/Erzgebirge, Lichtenberg-Weißenborn, Mittelsachsen, Sachsen, Deutschland"
   }
 }
