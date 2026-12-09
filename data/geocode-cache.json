@@ -4602,5 +4602,15 @@
     "lat": 50.8327072,
     "lon": 13.4022855,
     "display_name": "09638, Lichtenberg/Erzgebirge, Lichtenberg-Weißenborn, Mittelsachsen, Sachsen, Deutschland"
+  },
+  "lauchhammer deutschland": {
+    "lat": 51.4977774,
+    "lon": 13.7400618,
+    "display_name": "Lauchhammer, Oberspreewald-Lausitz, Brandenburg, 01979, Deutschland"
+  },
+  "major-portals:85622 bedburg": {
+    "lat": 50.9972161,
+    "lon": 6.5767648,
+    "display_name": "Bedburg, Rhein-Erft-Kreis, Nordrhein-Westfalen, 50181, Deutschland"
   }
 }
