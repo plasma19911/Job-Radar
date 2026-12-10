@@ -4612,5 +4612,27 @@
     "lat": 50.9972161,
     "lon": 6.5767648,
     "display_name": "Bedburg, Rhein-Erft-Kreis, Nordrhein-Westfalen, 50181, Deutschland"
-  }
+  },
+  "better space oranienstraße 183 berlin deutschland": null,
+  "13507 berlin deutschland": {
+    "lat": 52.5762682,
+    "lon": 13.2733723,
+    "display_name": "13507, Tegel, Reinickendorf, Berlin, Deutschland"
+  },
+  "major-portals:85622 heppenheim": {
+    "lat": 49.64999,
+    "lon": 8.66768,
+    "display_name": "Heppenheim, Kreis Bergstraße, Hessen, 64646, Deutschland"
+  },
+  "major-portals:großbeerenstraße 185 14482 potsdam": {
+    "lat": 52.383515,
+    "lon": 13.1192655,
+    "display_name": "ADTV – Tanzschule \"Tanzhaus Potsdam\", 185, Großbeerenstraße, Babelsberg Süd, Potsdam, Brandenburg, 14482, Deutschland"
+  },
+  "major-portals:großbeerenstr 185 14482 potsdam": {
+    "lat": 52.383515,
+    "lon": 13.1192655,
+    "display_name": "ADTV – Tanzschule \"Tanzhaus Potsdam\", 185, Großbeerenstraße, Babelsberg Süd, Potsdam, Brandenburg, 14482, Deutschland"
+  },
+  "nokey:madrid spain": null
 }
