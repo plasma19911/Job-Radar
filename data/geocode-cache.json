@@ -4644,5 +4644,13 @@
     "lat": 52.4030431,
     "lon": 13.0670995,
     "display_name": "14467, Historische Innenstadt, Potsdam, Brandenburg, Deutschland"
+  },
+  "extra:ba lichtenberg alt friedrichsfelde 60 vollzeit publizierung bis 08 01 2027 unbefristet 10315 berlin": null,
+  "extra:ba lichtenberg wartenberger straße 24 vollzeit publizierung bis 01 01 2027 unbefristet 13053 berlin": null,
+  "extra:jobcenter berlin lichtenberg vollzeit publizierung bis 01 01 2027 unbefristet 10365 berlin": null,
+  "expanded15:12459 berlin": {
+    "lat": 52.4652506,
+    "lon": 13.5280941,
+    "display_name": "12459, Oberschöneweide, Treptow-Köpenick, Berlin, Deutschland"
   }
 }
