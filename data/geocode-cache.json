@@ -4634,5 +4634,15 @@
     "lon": 13.1192655,
     "display_name": "ADTV – Tanzschule \"Tanzhaus Potsdam\", 185, Großbeerenstraße, Babelsberg Süd, Potsdam, Brandenburg, 14482, Deutschland"
   },
-  "nokey:madrid spain": null
+  "nokey:madrid spain": null,
+  "expanded15:15745 wildau": {
+    "lat": 52.3213599,
+    "lon": 13.6215596,
+    "display_name": "15745, Wildau, Schenkendorf-Krummensee, Dahme-Spreewald, Brandenburg, Deutschland"
+  },
+  "expanded15:14467 potsdam": {
+    "lat": 52.4030431,
+    "lon": 13.0670995,
+    "display_name": "14467, Historische Innenstadt, Potsdam, Brandenburg, Deutschland"
+  }
 }
