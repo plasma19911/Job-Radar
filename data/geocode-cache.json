@@ -4652,5 +4652,18 @@
     "lat": 52.4652506,
     "lon": 13.5280941,
     "display_name": "12459, Oberschöneweide, Treptow-Köpenick, Berlin, Deutschland"
-  }
+  },
+  "berlin freiburg deutschland": null,
+  "altdobern deutschland": {
+    "lat": 51.6511561,
+    "lon": 14.0342532,
+    "display_name": "Altdöbern, Oberspreewald-Lausitz, Brandenburg, Deutschland"
+  },
+  "goppingen deutschland": {
+    "lat": 48.7031377,
+    "lon": 9.6541116,
+    "display_name": "Göppingen, VVG der Stadt Göppingen, Landkreis Göppingen, Baden-Württemberg, Deutschland"
+  },
+  "extra:kruppstr 2 vollzeit 10557 berlin": null,
+  "extra:yorckstr 4 11 yorck 10965 berlin": null
 }
