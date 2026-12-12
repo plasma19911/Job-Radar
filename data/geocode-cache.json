@@ -4675,5 +4675,20 @@
     "lat": 52.5122698,
     "lon": 13.4394216,
     "display_name": "10243, Friedrichshain, Friedrichshain-Kreuzberg, Berlin, Deutschland"
+  },
+  "linowsee 16831 rheinsberg deutschland": {
+    "lat": 53.0978775,
+    "lon": 12.846458,
+    "display_name": "Linowsee, Linow, Rheinsberg, Ostprignitz-Ruppin, Brandenburg, 16831, Deutschland"
+  },
+  "78727 oberndorf am neckar deutschland": {
+    "lat": 48.2951634,
+    "lon": 8.5709431,
+    "display_name": "78727, Oberndorf am Neckar, VVG der Stadt Oberndorf am Neckar, Landkreis Rottweil, Baden-Württemberg, Deutschland"
+  },
+  "10585 berlin deutschland": {
+    "lat": 52.5152076,
+    "lon": 13.3056792,
+    "display_name": "10585, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
   }
 }
