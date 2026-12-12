@@ -4670,5 +4670,10 @@
     "lat": 48.1371079,
     "lon": 11.5753822,
     "address": "München, Bayern, Deutschland"
+  },
+  "expanded15:10243 berlin": {
+    "lat": 52.5122698,
+    "lon": 13.4394216,
+    "display_name": "10243, Friedrichshain, Friedrichshain-Kreuzberg, Berlin, Deutschland"
   }
 }
