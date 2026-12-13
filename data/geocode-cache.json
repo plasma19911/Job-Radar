@@ -4690,5 +4690,20 @@
     "lat": 52.5152076,
     "lon": 13.3056792,
     "display_name": "10585, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
+  },
+  "expanded15:15562 rudersdorf bei berlin": {
+    "lat": 52.4724997,
+    "lon": 13.796529,
+    "display_name": "15562, Rüdersdorf, Rüdersdorf bei Berlin, Märkisch-Oderland, Brandenburg, Deutschland"
+  },
+  "expanded15:13587 berlin": {
+    "lat": 52.5769005,
+    "lon": 13.1855967,
+    "display_name": "13587, Hakenfelde, Spandau, Berlin, Deutschland"
+  },
+  "expanded15:12161 berlin": {
+    "lat": 52.4703845,
+    "lon": 13.3269733,
+    "display_name": "12161, Friedenau, Tempelhof-Schöneberg, Berlin, Deutschland"
   }
 }
