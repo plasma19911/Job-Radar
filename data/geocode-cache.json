@@ -4705,5 +4705,10 @@
     "lat": 52.4703845,
     "lon": 13.3269733,
     "display_name": "12161, Friedenau, Tempelhof-Schöneberg, Berlin, Deutschland"
+  },
+  "03238 sallgast deutschland": {
+    "lat": 51.5890903,
+    "lon": 13.8488366,
+    "display_name": "Sallgast, Kleine Elster (Niederlausitz), Elbe-Elster, Brandenburg, Deutschland"
   }
 }
