@@ -4710,5 +4710,10 @@
     "lat": 51.5890903,
     "lon": 13.8488366,
     "display_name": "Sallgast, Kleine Elster (Niederlausitz), Elbe-Elster, Brandenburg, Deutschland"
+  },
+  "expanded15:12053 berlin": {
+    "lat": 52.4770984,
+    "lon": 13.4324541,
+    "display_name": "12053, Neukölln, Berlin, Deutschland"
   }
 }
