@@ -4715,5 +4715,42 @@
     "lat": 52.4770984,
     "lon": 13.4324541,
     "display_name": "12053, Neukölln, Berlin, Deutschland"
+  },
+  "berlin ella barowsky straße deutschland": {
+    "lat": 52.4767851,
+    "lon": 13.361776,
+    "display_name": "ENGIE Deutschland, 44, Ella-Barowsky-Straße, Rote Insel, Schöneberg, Tempelhof-Schöneberg, Berlin, 10829, Deutschland"
+  },
+  "berlin alexanderplatz deutschland": {
+    "lat": 52.5214574,
+    "lon": 13.4110794,
+    "display_name": "Berlin Alexanderplatz, 2, Dircksenstraße, Klosterviertel, Spandauer Vorstadt, Mitte, Berlin, 10179, Deutschland"
+  },
+  "berlin bgst deutschland": null,
+  "herzbergstraße 79 10365 berlin deutschland": {
+    "lat": 52.5279222,
+    "lon": 13.508992,
+    "display_name": "Evangelisches Krankenhaus Königin Elisabeth Herzberge, 79, Herzbergstraße, Lichtenberg, Berlin, 10365, Deutschland"
+  },
+  "14532 stahnsdorf guterfelde deutschland": {
+    "lat": 52.3701278,
+    "lon": 13.2029187,
+    "display_name": "14532, Güterfelde, Stahnsdorf, Potsdam-Mittelmark, Brandenburg, Deutschland"
+  },
+  "extra:turmstraße 86 verwaltungsakademie berlin 10559 berlin": null,
+  "major-portals:12559 berlin": {
+    "lat": 52.4156269,
+    "lon": 13.6619117,
+    "display_name": "12559, Müggelheim, Treptow-Köpenick, Berlin, Deutschland"
+  },
+  "major-portals:bezirk mitte": {
+    "lat": 49.261797,
+    "lon": 6.9747594,
+    "display_name": "Bezirk Mitte, Saarbrücken, Regionalverband Saarbrücken, Saarland, Deutschland"
+  },
+  "nokey:wiesbaden de": {
+    "lat": 50.0820384,
+    "lon": 8.2416556,
+    "address": "Wiesbaden, Hessen, Deutschland"
   }
 }
