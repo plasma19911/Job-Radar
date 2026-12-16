@@ -4752,5 +4752,10 @@
     "lat": 50.0820384,
     "lon": 8.2416556,
     "address": "Wiesbaden, Hessen, Deutschland"
+  },
+  "major-portals:am rondell 5 12529 schonefeld": {
+    "lat": 52.3696171,
+    "lon": 13.5582506,
+    "display_name": "Netto Marken-Discount, 5, Am Rondell, Fachmarktzentrum Waltersdorf, Waltersdorf, Schönefeld, Schenkendorf-Krummensee, Dahme-Spreewald, Brandenburg, 12529, Deutschland"
   }
 }
