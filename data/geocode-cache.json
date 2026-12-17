@@ -4763,5 +4763,10 @@
     "lon": 14.9447542,
     "display_name": "02929, Rothenburg/O.L., Rothenburg/Oberlausitz, Görlitz, Sachsen, Deutschland"
   },
-  "major-portals:berlin hamburg munchen koln frankfurt am main berlin": null
+  "major-portals:berlin hamburg munchen koln frankfurt am main berlin": null,
+  "14662 friesack deutschland": {
+    "lat": 52.7269259,
+    "lon": 12.6189606,
+    "display_name": "14662, Vietznitz, Wiesenaue, Friesack, Havelland, Brandenburg, Deutschland"
+  }
 }
