@@ -4773,5 +4773,10 @@
     "lat": 50.7857456,
     "lon": 6.1340185,
     "display_name": "Charlottenburger Allee, Verlautenheide, Haaren, Aachen, Städteregion Aachen, Nordrhein-Westfalen, 52068, Deutschland"
+  },
+  "expanded15:12059 berlin": {
+    "lat": 52.4809088,
+    "lon": 13.4512643,
+    "display_name": "12059, Neukölln, Berlin, Deutschland"
   }
 }
