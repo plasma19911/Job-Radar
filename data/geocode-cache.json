@@ -4778,5 +4778,22 @@
     "lat": 52.4809088,
     "lon": 13.4512643,
     "display_name": "12059, Neukölln, Berlin, Deutschland"
+  },
+  "nurnberger straße 49 10789 berlin deutschland": {
+    "lat": 52.5010751,
+    "lon": 13.3373681,
+    "display_name": "49, Nürnberger Straße, City West, Schöneberg, Charlottenburg-Wilmersdorf, Berlin, 10789, Deutschland"
+  },
+  "extra:egon erwin kisch str 106 13059 berlin vollzeit publizierung bis 08 01 2027 unbefristet 13059 berlin": null,
+  "extra:ba lichtenberg alt friedrichsfelde 60 publizierung bis 01 01 2027 unbefristet 10315 berlin": null,
+  "expanded15:65189 wiesbaden": {
+    "lat": 50.0717192,
+    "lon": 8.259118,
+    "display_name": "65189, Südost, Wiesbaden, Hessen, Deutschland"
+  },
+  "nokey:dortmund de": {
+    "lat": 51.5142273,
+    "lon": 7.4652789,
+    "address": "Dortmund, Nordrhein-Westfalen, Deutschland"
   }
 }
