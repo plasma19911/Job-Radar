@@ -4800,5 +4800,12 @@
     "lat": 52.5165074,
     "lon": 13.4539715,
     "display_name": "Petersburger Straße, Hausburgviertel, Friedrichshain, Friedrichshain-Kreuzberg, Berlin, 10247, Deutschland"
-  }
+  },
+  "muncheberg deutschland": {
+    "lat": 52.5037484,
+    "lon": 14.1404688,
+    "display_name": "Müncheberg, Märkisch-Oderland, Brandenburg, 15374, Deutschland"
+  },
+  "extra:ba lichtenberg alt friedrichsfelde 60 vollzeit publizierung bis 01 01 2027 unbefristet 10315 berlin": null,
+  "extra:ba lichtenberg alt friedrichsfelde 60 vollzeit publizierung bis 15 01 2027 unbefristet 10315 berlin": null
 }
