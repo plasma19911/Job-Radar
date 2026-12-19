@@ -4808,5 +4808,12 @@
   },
   "extra:ba lichtenberg alt friedrichsfelde 60 vollzeit publizierung bis 01 01 2027 unbefristet 10315 berlin": null,
   "extra:ba lichtenberg alt friedrichsfelde 60 vollzeit publizierung bis 15 01 2027 unbefristet 10315 berlin": null,
-  "extra:blumenstr 13 13439 berlin wilhelmsruher damm 142e unbefristet 13585 berlin": null
+  "extra:blumenstr 13 13439 berlin wilhelmsruher damm 142e unbefristet 13585 berlin": null,
+  "extra:fehrbelliner platz 4 unbefristet 10707 berlin": null,
+  "extra:furstenbrunner weg 22 30 12629 berlin kyritzer str 51 unbefristet 14059 berlin": null,
+  "nokey:lubeck de": {
+    "lat": 53.866444,
+    "lon": 10.684738,
+    "address": "Lübeck, Schleswig-Holstein, Deutschland"
+  }
 }
