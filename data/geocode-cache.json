@@ -4815,5 +4815,11 @@
     "lat": 53.866444,
     "lon": 10.684738,
     "address": "Lübeck, Schleswig-Holstein, Deutschland"
+  },
+  "extra:blumenstr 13 13439 berlin wilhelmsruher damm 142e 12169 berlin immenweg 8 unbefristet 13585 berlin": null,
+  "expanded15:12683 berlin": {
+    "lat": 52.5074501,
+    "lon": 13.5591631,
+    "display_name": "12683, Biesdorf, Marzahn-Hellersdorf, Berlin, Deutschland"
   }
 }
