@@ -4827,5 +4827,10 @@
     "lon": 13.62807,
     "display_name": "Rüdnitz, Biesenthal-Barnim, Barnim, Brandenburg, Deutschland"
   },
-  "extra:kyritzer str 51 10829 berlin sachsendamm 2 7 13585 berlin blumenstr 13 unbefristet 12629 berlin": null
+  "extra:kyritzer str 51 10829 berlin sachsendamm 2 7 13585 berlin blumenstr 13 unbefristet 12629 berlin": null,
+  "expanded15:13158 berlin": {
+    "lat": 52.5931548,
+    "lon": 13.3834312,
+    "display_name": "13158, Rosenthal, Pankow, Berlin, Deutschland"
+  }
 }
