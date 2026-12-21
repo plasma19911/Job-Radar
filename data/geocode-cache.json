@@ -4832,5 +4832,11 @@
     "lat": 52.5931548,
     "lon": 13.3834312,
     "display_name": "13158, Rosenthal, Pankow, Berlin, Deutschland"
+  },
+  "munsterplatz 89073 ulm donau deutschland": null,
+  "14059 berlin deutschland": {
+    "lat": 52.5205365,
+    "lon": 13.2879135,
+    "display_name": "14059, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
   }
 }
