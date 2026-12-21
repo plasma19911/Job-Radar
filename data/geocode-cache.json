@@ -4838,5 +4838,15 @@
     "lat": 52.5205365,
     "lon": 13.2879135,
     "display_name": "14059, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
+  },
+  "15230 frankfurt oder deutschland": {
+    "lat": 52.336585,
+    "lon": 14.5517922,
+    "display_name": "15230, Innenstadt, Frankfurt (Oder), Frankfurt (Oder), Brandenburg, Deutschland"
+  },
+  "12051 berlin deutschland": {
+    "lat": 52.466904,
+    "lon": 13.4298638,
+    "display_name": "12051, Neukölln, Berlin, Deutschland"
   }
 }
