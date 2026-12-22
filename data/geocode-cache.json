@@ -4853,5 +4853,26 @@
     "lat": 48.4513932,
     "lon": 9.3398055,
     "display_name": "Ohnastetter Straße, Würtingen, St. Johann, Landkreis Reutlingen, Baden-Württemberg, 72813, Deutschland"
+  },
+  "12619 berlin deutschland": {
+    "lat": 52.5234056,
+    "lon": 13.5884615,
+    "display_name": "12619, Hellersdorf, Marzahn-Hellersdorf, Berlin, Deutschland"
+  },
+  "extra:radelandstr 21 13589 berlin": {
+    "lat": 52.555533,
+    "lon": 13.1920431,
+    "display_name": "21, Radelandstraße, Maselake-Zentrum, Falkenhagener Feld, Spandau, Berlin, 13589, Deutschland"
+  },
+  "major-portals:10963 berlin 10963 berlin": null,
+  "nokey:erding de": {
+    "lat": 48.3064441,
+    "lon": 11.9076579,
+    "address": "Erding, Landkreis Erding, Bayern, 85435, Deutschland"
+  },
+  "nokey:landsberg am lech": {
+    "lat": 48.0497474,
+    "lon": 10.8768728,
+    "address": "Landsberg am Lech, Landkreis Landsberg am Lech, Bayern, 86899, Deutschland"
   }
 }
