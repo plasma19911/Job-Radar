@@ -4874,5 +4874,15 @@
     "lat": 48.0497474,
     "lon": 10.8768728,
     "address": "Landsberg am Lech, Landkreis Landsberg am Lech, Bayern, 86899, Deutschland"
+  },
+  "10369 berlin deutschland": {
+    "lat": 52.5294386,
+    "lon": 13.4693734,
+    "display_name": "10369, Fennpfuhl, Lichtenberg, Berlin, Deutschland"
+  },
+  "expanded15:14052 berlin": {
+    "lat": 52.5159278,
+    "lon": 13.2560661,
+    "display_name": "14052, Westend, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
   }
 }
