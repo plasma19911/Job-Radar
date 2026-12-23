@@ -4901,5 +4901,10 @@
     "lat": 52.5229073,
     "lon": 13.3875704,
     "display_name": "Bio Company, 136, Friedrichstraße, Dorotheenstadt, Mitte, Berlin, 10117, Deutschland"
+  },
+  "10553 berlin deutschland": {
+    "lat": 52.5305273,
+    "lon": 13.3214751,
+    "display_name": "10553, Moabit, Mitte, Berlin, Deutschland"
   }
 }
