@@ -4884,5 +4884,17 @@
     "lat": 52.5159278,
     "lon": 13.2560661,
     "display_name": "14052, Westend, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
+  },
+  "germany berlin corporate deutschland": null,
+  "berlin france team deutschland": null,
+  "74523 schwabisch hall deutschland": {
+    "lat": 49.111595,
+    "lon": 9.7608912,
+    "display_name": "74523, Schwäbisch Hall, VVG der Stadt Schwäbisch Hall, Landkreis Schwäbisch Hall, Baden-Württemberg, Deutschland"
+  },
+  "expanded15:14059 berlin": {
+    "lat": 52.5205365,
+    "lon": 13.2879135,
+    "display_name": "14059, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
   }
 }
