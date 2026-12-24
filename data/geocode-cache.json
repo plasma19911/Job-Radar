@@ -4907,5 +4907,10 @@
     "lon": 13.3214751,
     "display_name": "10553, Moabit, Mitte, Berlin, Deutschland"
   },
-  "nokey:manila metro manila philippines": null
+  "nokey:manila metro manila philippines": null,
+  "teupitz deutschland": {
+    "lat": 52.1349381,
+    "lon": 13.6147315,
+    "display_name": "Teupitz, Schenkenländchen, Dahme-Spreewald, Brandenburg, 15755, Deutschland"
+  }
 }
