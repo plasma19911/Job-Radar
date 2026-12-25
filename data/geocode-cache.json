@@ -4920,5 +4920,10 @@
   },
   "extra:vollzeit publizierung bis 08 01 2027 unbefristet 10367 berlin": null,
   "nokey:netherlands remote": null,
-  "nokey:mandaluyong city metro manila philippines": null
+  "nokey:mandaluyong city metro manila philippines": null,
+  "01945 hermsdorf deutschland": {
+    "lat": 50.8573252,
+    "lon": 11.9101683,
+    "display_name": "bofrost Josef H. Boquoi Deutschland, 17, Am Wachtelberg, St. Gangloff, Hermsdorf, Saale-Holzland-Kreis, Thüringen, 07629, Deutschland"
+  }
 }
