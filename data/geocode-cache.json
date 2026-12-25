@@ -4930,5 +4930,10 @@
     "lat": 52.4974716,
     "lon": 13.3427239,
     "display_name": "10777, Schöneberg, Tempelhof-Schöneberg, Berlin, Deutschland"
+  },
+  "bad freienwalde oder deutschland": {
+    "lat": 52.787521,
+    "lon": 14.0300689,
+    "display_name": "Bad Freienwalde (Oder), Wölsickendorf-Wollenberg, Märkisch-Oderland, Brandenburg, 16259, Deutschland"
   }
 }
