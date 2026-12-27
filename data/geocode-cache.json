@@ -4935,5 +4935,10 @@
     "lat": 52.787521,
     "lon": 14.0300689,
     "display_name": "Bad Freienwalde (Oder), Wölsickendorf-Wollenberg, Märkisch-Oderland, Brandenburg, 16259, Deutschland"
+  },
+  "kasel golzig deutschland": {
+    "lat": 51.9341727,
+    "lon": 13.6973976,
+    "display_name": "Kasel-Golzig, Unterspreewald, Dahme-Spreewald, Brandenburg, Deutschland"
   }
 }
