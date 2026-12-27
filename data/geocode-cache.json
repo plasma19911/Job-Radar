@@ -4940,5 +4940,10 @@
     "lat": 51.9341727,
     "lon": 13.6973976,
     "display_name": "Kasel-Golzig, Unterspreewald, Dahme-Spreewald, Brandenburg, Deutschland"
+  },
+  "hohenselchow groß pinnow deutschland": {
+    "lat": 53.190543,
+    "lon": 14.2872688,
+    "display_name": "Hohenselchow-Groß Pinnow, Gartz (Oder), Uckermark, Brandenburg, Deutschland"
   }
 }
