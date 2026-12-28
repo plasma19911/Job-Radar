@@ -4945,5 +4945,17 @@
     "lat": 53.190543,
     "lon": 14.2872688,
     "display_name": "Hohenselchow-Groß Pinnow, Gartz (Oder), Uckermark, Brandenburg, Deutschland"
-  }
+  },
+  "kotzen deutschland": {
+    "lat": 52.6570693,
+    "lon": 12.5401375,
+    "display_name": "Kotzen, Nennhausen, Havelland, Brandenburg, Deutschland"
+  },
+  "14163 berlin deutschland": {
+    "lat": 52.4368831,
+    "lon": 13.2385492,
+    "display_name": "14163, Zehlendorf, Steglitz-Zehlendorf, Berlin, Deutschland"
+  },
+  "extra:teichstr 65 berufserfahrung arzt vollzeit publizierung bis 22 01 2027 13407 berlin": null,
+  "extra:salzburger straße 21 25 publizierung bis 18 01 2027 unbefristet 10825 berlin": null
 }
