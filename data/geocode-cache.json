@@ -4957,5 +4957,10 @@
     "display_name": "14163, Zehlendorf, Steglitz-Zehlendorf, Berlin, Deutschland"
   },
   "extra:teichstr 65 berufserfahrung arzt vollzeit publizierung bis 22 01 2027 13407 berlin": null,
-  "extra:salzburger straße 21 25 publizierung bis 18 01 2027 unbefristet 10825 berlin": null
+  "extra:salzburger straße 21 25 publizierung bis 18 01 2027 unbefristet 10825 berlin": null,
+  "extra:parochialstraße 3 10179 berlin": {
+    "lat": 52.5173018,
+    "lon": 13.4120881,
+    "display_name": "3, Parochialstraße, Klosterviertel, Spandauer Vorstadt, Mitte, Berlin, 10179, Deutschland"
+  }
 }
