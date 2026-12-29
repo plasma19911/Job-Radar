@@ -4973,5 +4973,15 @@
     "lat": 53.1373426,
     "lon": 8.2084333,
     "display_name": "26122, Dobbenviertel, 1. Bezirk, Oldenburg, Niedersachsen, Deutschland"
+  },
+  "heideland deutschland": {
+    "lat": 50.9986038,
+    "lon": 11.9199529,
+    "display_name": "Heideland, Heideland-Elstertal-Schkölen, Saale-Holzland-Kreis, Thüringen, 07613, Deutschland"
+  },
+  "16247 joachimsthal deutschland": {
+    "lat": 52.9787954,
+    "lon": 13.7618834,
+    "display_name": "16247, Joachimsthal, Joachimsthal (Schorfheide), Barnim, Brandenburg, Deutschland"
   }
 }
