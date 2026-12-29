@@ -4963,5 +4963,15 @@
     "lon": 13.4120881,
     "display_name": "3, Parochialstraße, Klosterviertel, Spandauer Vorstadt, Mitte, Berlin, 10179, Deutschland"
   },
-  "extra:fehrbelliner platz 1 fehrbelliner platz publizierung bis 18 01 2027 unbefristet 10707 berlin": null
+  "extra:fehrbelliner platz 1 fehrbelliner platz publizierung bis 18 01 2027 unbefristet 10707 berlin": null,
+  "12101 berlin deutschland": {
+    "lat": 52.4781332,
+    "lon": 13.381726,
+    "display_name": "12101, Tempelhof, Tempelhof-Schöneberg, Berlin, Deutschland"
+  },
+  "expanded15:26122 oldenburg oldb": {
+    "lat": 53.1373426,
+    "lon": 8.2084333,
+    "display_name": "26122, Dobbenviertel, 1. Bezirk, Oldenburg, Niedersachsen, Deutschland"
+  }
 }
