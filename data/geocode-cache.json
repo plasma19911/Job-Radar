@@ -5008,5 +5008,10 @@
     "lat": 52.5442867,
     "lon": 13.4413963,
     "display_name": "10409, Prenzlauer Berg, Pankow, Berlin, Deutschland"
+  },
+  "gerdshagen deutschland": {
+    "lat": 53.2445323,
+    "lon": 12.1985369,
+    "display_name": "Gerdshagen, Meyenburg, Halenbeck-Rohlsdorf, Prignitz, Brandenburg, 16945, Deutschland"
   }
 }
