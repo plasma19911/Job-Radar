@@ -4988,5 +4988,25 @@
     "lat": 52.3692852,
     "lon": 12.3458623,
     "display_name": "14789, Warchau, Rosenau, Wusterwitz, Potsdam-Mittelmark, Brandenburg, Deutschland"
+  },
+  "friedrich engels straße 80 14473 potsdam deutschland": {
+    "lat": 52.3904434,
+    "lon": 13.0734347,
+    "display_name": "MyPlace-SelfStorage, 80, Friedrich-Engels-Straße, Hauptbahnhof und Brauhausberg Nord, Potsdam, Brandenburg, 14473, Deutschland"
+  },
+  "motzener straße 41 12277 berlin deutschland": {
+    "lat": 52.3987965,
+    "lon": 13.3834437,
+    "display_name": "41, Motzener Straße, Marienfelde, Tempelhof-Schöneberg, Berlin, Schenkendorf-Krummensee, 12277, Deutschland"
+  },
+  "major-portals:konigsberger straße 28 12207 berlin": {
+    "lat": 52.4298557,
+    "lon": 13.3140849,
+    "display_name": "28, Königsberger Straße, Lichterfelde Ost, Lichterfelde, Steglitz-Zehlendorf, Berlin, 12207, Deutschland"
+  },
+  "expanded15:10409 berlin": {
+    "lat": 52.5442867,
+    "lon": 13.4413963,
+    "display_name": "10409, Prenzlauer Berg, Pankow, Berlin, Deutschland"
   }
 }
