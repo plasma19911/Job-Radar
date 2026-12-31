@@ -5028,5 +5028,11 @@
     "lat": 52.4464883,
     "lon": 13.399414,
     "display_name": "12109, Mariendorf, Tempelhof-Schöneberg, Berlin, Deutschland"
-  }
+  },
+  "17337 uckerland deutschland": {
+    "lat": 53.4653867,
+    "lon": 13.7777074,
+    "display_name": "17337, Lübbenow, Uckerland, Uckermark, Brandenburg, Deutschland"
+  },
+  "03253 trobitz deutschland": null
 }
