@@ -5013,5 +5013,20 @@
     "lat": 53.2445323,
     "lon": 12.1985369,
     "display_name": "Gerdshagen, Meyenburg, Halenbeck-Rohlsdorf, Prignitz, Brandenburg, 16945, Deutschland"
+  },
+  "ruckersdorf deutschland": {
+    "lat": 50.821221,
+    "lon": 12.2190339,
+    "display_name": "Rückersdorf, Ländereck, Greiz, Thüringen, 07580, Deutschland"
+  },
+  "14199 berlin deutschland": {
+    "lat": 52.4776604,
+    "lon": 13.2950726,
+    "display_name": "14199, Schmargendorf, Charlottenburg-Wilmersdorf, Berlin, Deutschland"
+  },
+  "expanded15:12109 berlin": {
+    "lat": 52.4464883,
+    "lon": 13.399414,
+    "display_name": "12109, Mariendorf, Tempelhof-Schöneberg, Berlin, Deutschland"
   }
 }
