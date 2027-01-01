@@ -5040,5 +5040,15 @@
     "lat": 52.7236613,
     "lon": 13.193295,
     "display_name": "Leegebruch, Oberhavel, Brandenburg, 16767, Deutschland"
+  },
+  "03249 sonnewalde deutschland": {
+    "lat": 51.7020787,
+    "lon": 13.6362331,
+    "display_name": "03249, Sonnewalde, Elbe-Elster, Brandenburg, Deutschland"
+  },
+  "nokey:leipzig de": {
+    "lat": 51.3406321,
+    "lon": 12.3747329,
+    "address": "Leipzig, Sachsen, Deutschland"
   }
 }
