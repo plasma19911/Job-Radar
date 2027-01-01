@@ -5035,5 +5035,10 @@
     "display_name": "17337, Lübbenow, Uckerland, Uckermark, Brandenburg, Deutschland"
   },
   "03253 trobitz deutschland": null,
-  "berlin sgs deutschland": null
+  "berlin sgs deutschland": null,
+  "leegebruch deutschland": {
+    "lat": 52.7236613,
+    "lon": 13.193295,
+    "display_name": "Leegebruch, Oberhavel, Brandenburg, 16767, Deutschland"
+  }
 }
