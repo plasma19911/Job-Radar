@@ -5056,5 +5056,15 @@
     "lon": 13.3184893,
     "display_name": "12163, Steglitz, Steglitz-Zehlendorf, Berlin, Deutschland"
   },
-  "expanded15:4644 grunau im almtal": null
+  "expanded15:4644 grunau im almtal": null,
+  "14778 beetzsee deutschland": {
+    "lat": 52.4081394,
+    "lon": 12.5919446,
+    "display_name": "14778, Wust, Brandenburg an der Havel, Beetzsee, Brandenburg, Deutschland"
+  },
+  "breydin deutschland": {
+    "lat": 52.7755215,
+    "lon": 13.8312793,
+    "display_name": "Breydin, Biesenthal-Barnim, Barnim, Brandenburg, Deutschland"
+  }
 }
