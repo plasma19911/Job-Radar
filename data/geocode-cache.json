@@ -5066,5 +5066,10 @@
     "lat": 52.7755215,
     "lon": 13.8312793,
     "display_name": "Breydin, Biesenthal-Barnim, Barnim, Brandenburg, Deutschland"
+  },
+  "karstadt deutschland": {
+    "lat": 53.2883824,
+    "lon": 11.4893222,
+    "display_name": "Karstädt, Grabow, Ludwigslust-Parchim, Mecklenburg-Vorpommern, Deutschland"
   }
 }
