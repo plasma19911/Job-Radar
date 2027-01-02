@@ -5050,5 +5050,10 @@
     "lat": 51.3406321,
     "lon": 12.3747329,
     "address": "Leipzig, Sachsen, Deutschland"
+  },
+  "major-portals:12163 berlin": {
+    "lat": 52.4626395,
+    "lon": 13.3184893,
+    "display_name": "12163, Steglitz, Steglitz-Zehlendorf, Berlin, Deutschland"
   }
 }
